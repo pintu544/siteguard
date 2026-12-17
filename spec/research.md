@@ -12,7 +12,7 @@ Findings that grill/spec/design answers depend on. Rule 12: if it isn't written 
 - Eligibility: solo allowed (teams of 1–5), worldwide incl. India, 18+. Entry must be new — not previously published/entered/awarded.
 - Judging: Innovation & Creativity 30%, Commercial Potential & Feasibility 35%, Practical Value 25%, Storytelling & Presentation 10%.
 - Prizes (Thunderstorm): Champion USD 5,000; three category awards USD 1,700 each. Non-Taiwan residents: 20% withholding tax.
-- IP note: winners grant ASUS/Intel/Hailo a perpetual, royalty-free license (economic rights, worldwide, incl. sublicensing). Flagged to Pintu before entry; he approved proceeding.
+- IP note: winners grant ASUS/Intel/Hailo a perpetual, royalty-free license (economic rights, worldwide, incl. sublicensing). Flagged to the maintainer before entry; he approved proceeding.
 - 20 teams advance to Stage II (10 per battlefield: 5 online + 5 onsite). Stage II kick-off Nov 6; final submission Dec 4.
 
 ## T1 spike outcome (completed 2026-10-10, ~08:00 UTC — within 3h timebox)
@@ -59,6 +59,6 @@ Findings that grill/spec/design answers depend on. Rule 12: if it isn't written 
   FPS, demonstrating load/run variability; public claims use the lower 1.4
   baseline. No per-stage timing or browser-render latency was instrumented.
 
-## Stack facts (verified from Pintu's own history)
+## Stack facts (verified from the maintainer's own history)
 - Node.js + Express + Socket.IO and real-time WebSocket dashboards are his proven stack (ShypBuddy tracking dashboards, 50K+ req/day APIs). Vanilla-JS dashboard chosen for Stage I speed; no claim this is the long-term frontend.
 - Python ML services on Render are his proven pattern (CardioSight API). Local-only for Stage I; no deploy claim.

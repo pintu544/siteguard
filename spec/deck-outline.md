@@ -2,7 +2,7 @@
 
 Covers all six required sections. Page counts are ceilings, not targets.
 
-1. **Title** (1): SiteGuard — Agentic AI Workplace Safety Copilot. Battlefield Thunderstorm, Global Online, Workplace AI. Team: Pintu Kumar (solo).
+1. **Title** (1): SiteGuard — Agentic AI Workplace Safety Copilot. Battlefield Thunderstorm, Global Online, Workplace AI. Team: the maintainer (solo).
 2. **Scenario + problem** (3): construction head injuries from missing PPE; clipboard inspections are spotty and unauditable; the cost of one incident vs. continuous monitoring. One real-world anchor stat with source.
 3. **Intended tools + methods** (4): third-party YOLOv8 PPE weights through Ultralytics (model/runtime/data-license caveats disclosed); lightweight overlap tracking; Node/Express + Socket.IO real-time pipeline; the agentic policy loop—perceive → reason (per-track N-frame confirmation, escalation, clear resolution) → act (alerts, incident log, snapshot, acknowledgement, CSV export). What is real vs. simulated, stated plainly.
 4. **Expected outcomes** (2): Stage I—working laptop simulation with measured processed-frame throughput, explicitly unmeasured alert latency, and an auditable incident log. Stage II—port and benchmark on the Thunderstorm VM (Intel Arc Pro B70, 367 TOPS), multi-camera, LLM incident summaries.

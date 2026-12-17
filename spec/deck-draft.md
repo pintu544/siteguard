@@ -1,7 +1,7 @@
 # SiteGuard — Stage I Proposal Deck (draft content)
 
 **Event:** ASUS UGen AI League Innovation Hackathon — Battlefield Thunderstorm · Global Online Track · Workplace AI theme
-**Team:** Pintu Kumar (solo) · **Stage I deadline:** Oct 14, 2026, 14:30 IST
+**Team:** the maintainer (solo) · **Stage I deadline:** Oct 14, 2026, 14:30 IST
 **Repo:** https://github.com/pintu544/siteguard
 
 17 slides total (≤20-page cap respected). One section per slide: title, bullets,
@@ -14,7 +14,7 @@ speaker notes. **This file is draft content, not a final PDF/PPTX submission.**
 **SiteGuard: Agentic AI Workplace Safety Copilot**
 - Real-time hard-hat (PPE) violation detection → auditable incident response
 - Battlefield Thunderstorm · Global Online Track · Workplace AI
-- Pintu Kumar — solo entry
+- The maintainer — solo entry
 - Stage I proposal · October 2026
 
 > Speaker notes: Set the frame in 15 seconds — this is a *safety copilot*, not a detector demo. The detector is commodity; the closed perceive → reason → act loop is the product.

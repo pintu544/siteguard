@@ -40,4 +40,4 @@ Construction sites lose workers to preventable head injuries, yet PPE compliance
 - Storytelling & Presentation (10%): demo video + deck.
 
 ## Out of scope (Stage I)
-Multi-camera; LLM-based reasoning or incident summarization; SMS/email/push integrations; model training or fine-tuning; Thunderstorm VM deployment (laptop only — target architecture lives in the deck); auth/multi-user; cloud hosting; automated retention; the demo-video recording itself (Pintu records); any work beyond the Oct 14, 14:30 IST submission. No outbound webhook is implemented in Stage I.
+Multi-camera; LLM-based reasoning or incident summarization; SMS/email/push integrations; model training or fine-tuning; Thunderstorm VM deployment (laptop only — target architecture lives in the deck); auth/multi-user; cloud hosting; automated retention; the demo-video recording itself (the maintainer records); any work beyond the Oct 14, 14:30 IST submission. No outbound webhook is implemented in Stage I.

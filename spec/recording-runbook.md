@@ -1,4 +1,4 @@
-# Recording runbook — SiteGuard Stage I demo video (Pintu's laptop)
+# Recording runbook — SiteGuard Stage I demo video (the maintainer's laptop)
 
 **Video requirement:** English narration, no more than 3 minutes, uploaded to
 YouTube as "Anyone with the link."

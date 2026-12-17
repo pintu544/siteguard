@@ -1,7 +1,7 @@
 # Demo script — SiteGuard Stage I video
 
 Target: one English take of about 2:30, safely below the three-minute limit.
-Pintu records on the laptop after completing `spec/recording-runbook.md`.
+The maintainer records on the laptop after completing `spec/recording-runbook.md`.
 
 ## 0:00–0:20 — Problem
 
